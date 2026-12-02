@@ -15,6 +15,7 @@ st.markdown(
     - **Pie**: explore sample cuisine data from a CSV file
     - **Live Crypto**: cached CoinGecko prices and session history
     - **Denver Weather**: temperature over time from Open-Meteo
+    - **Friendship Network**: explore the class friendship graph and its communities
 
     Use the left sidebar to switch pages.
     """
